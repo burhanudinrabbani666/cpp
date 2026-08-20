@@ -63,7 +63,8 @@ int main(int argc, char const *argv[])
                 cout << guests[i] << "\n";
         }
 
-        delete[] guests; // Clean up memory
+        // Clean up memory
+        delete[] guests;
         delete numGuests;
 
         return 0;
