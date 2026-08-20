@@ -24,7 +24,7 @@ int main(int argc, char const *argv[])
         // ========================================================
         // MEMORY ADDRESS
         // ========================================================
-        std::cout << &food; // outputs
+        std::cout << &food; // outputs 0x7fff0b841fb0
 
         return 0;
 }
