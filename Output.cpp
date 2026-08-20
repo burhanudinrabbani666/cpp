@@ -1,0 +1,11 @@
+#include <iostream>
+using namespace std;
+
+
+int main(int argc, char const *argv[])
+{
+        cout << "Hello world\n";
+        cout << "Im learning c++\n";
+
+        return 0;
+}
