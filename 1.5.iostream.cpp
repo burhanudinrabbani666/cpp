@@ -10,5 +10,5 @@ int main(int argc, char const *argv[])
   std::cin >> username;
   std::cout << "Hello " << username << '\n';
 
-  return 0;
+    return 0;
 }
