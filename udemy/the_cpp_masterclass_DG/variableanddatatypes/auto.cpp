@@ -8,6 +8,7 @@ int main(int argc, char const *argv[])
         auto var4{15.0L};
         auto var5{'e'};
 
+        // int modifier suffixed
         auto var6{123u};  // unsigned
         auto var7{123ul}; // unsigned long
         auto var8{123ll}; // long long
